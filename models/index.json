@@ -1,0 +1,21 @@
+{
+  "default_model": "v3_tuned",
+  "models": [
+    {
+      "key": "v3_tuned",
+      "label": "SVM Hybride v3 (Char+Word)",
+      "accuracy": "75.3%",
+      "f1_macro": "70.4%",
+      "path": "models/v3_tuned/",
+      "size_mb": 10.1
+    },
+    {
+      "key": "v2",
+      "label": "LinearSVC Calibré v2",
+      "accuracy": "72.3%",
+      "f1_macro": "66.6%",
+      "path": "models/v2/",
+      "size_mb": 3.7
+    }
+  ]
+}
